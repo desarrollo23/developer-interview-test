@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace Smartwyre.DeveloperTest.Types
+﻿namespace Smartwyre.DeveloperTest.Types
 {
     public class AmountPerUom : IIncentiveTypeCalculator
     {
